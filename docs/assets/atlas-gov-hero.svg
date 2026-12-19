@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+<title id="title">Atlas Gov — Raio-X do Brasil</title>
+<desc id="desc">Cabeçalho do projeto Atlas Gov, com mapa estilizado do Brasil, gráficos e indicadores.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#06172b"/><stop offset="1" stop-color="#102d37"/></linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#11b981"/><stop offset="1" stop-color="#8be4cf"/></linearGradient>
+  <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1" fill="#8ae5d4" opacity=".19"/></pattern>
+  <filter id="glow"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<rect width="1200" height="340" rx="20" fill="url(#bg)"/>
+<rect width="1200" height="340" rx="20" fill="url(#dots)"/>
+<circle cx="1004" cy="169" r="140" fill="#0fa987" opacity=".14" filter="url(#glow)"/>
+<g fill="none" stroke="#62c4b9" opacity=".20"><path d="M0 270H1200M0 200H1200M0 130H1200M0 60H1200"/><path d="M720 0V340M810 0V340M900 0V340M990 0V340M1080 0V340M1170 0V340"/></g>
+<g transform="translate(73,75)">
+  <rect x="0" y="0" width="72" height="72" rx="17" fill="#0f9f83" opacity=".19" stroke="#31d6b4"/>
+  <path d="M20 48L35 25L49 48M25 41H44M35 16V23" stroke="#9cf6dc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</g>
+<text x="165" y="123" fill="#f5fffc" font-size="56" font-family="Segoe UI,Arial,sans-serif" font-weight="800" letter-spacing="2">ATLAS GOV</text>
+<text x="76" y="179" fill="#8ce6c7" font-size="29" font-family="Segoe UI,Arial,sans-serif" font-weight="600">Raio-X do Brasil</text>
+<text x="76" y="217" fill="#b6cbd3" font-size="19" font-family="Segoe UI,Arial,sans-serif">Indicadores • Contas públicas • Governos • Legislação</text>
+<rect x="74" y="255" rx="12" width="166" height="35" fill="#0d6156" stroke="#2ab79e"/>
+<text x="157" y="278" text-anchor="middle" fill="#cbfff0" font-size="16" font-family="Segoe UI,Arial,sans-serif">RUST + TAURI</text>
+<rect x="252" y="255" rx="12" width="173" height="35" fill="#163745" stroke="#477b8a"/>
+<text x="338" y="278" text-anchor="middle" fill="#c2e3ed" font-size="16" font-family="Segoe UI,Arial,sans-serif">REACT + SQLITE</text>
+<g transform="translate(775,48)" opacity=".95">
+  <rect x="0" y="0" rx="20" width="366" height="242" fill="#0e2633" stroke="#2c6570" stroke-width="1.5"/>
+  <text x="26" y="37" fill="#b2d4db" font-size="14" font-family="Segoe UI,Arial,sans-serif" letter-spacing="1">OBSERVATÓRIO DE INDICADORES</text>
+  <path d="M27 155L83 136L130 150L183 91L239 117L289 70L339 84" fill="none" stroke="url(#gold)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M27 155L83 136L130 150L183 91L239 117L289 70L339 84V190H27Z" fill="#0caf8d" opacity=".13"/>
+  <g fill="#9af5d4"><circle cx="27" cy="155" r="5"/><circle cx="130" cy="150" r="5"/><circle cx="183" cy="91" r="5"/><circle cx="289" cy="70" r="5"/><circle cx="339" cy="84" r="5"/></g>
+  <g font-size="12" font-family="Segoe UI,Arial,sans-serif" fill="#a1c0c7"><text x="25" y="217">SÉRIES HISTÓRICAS</text><text x="240" y="217">BRASIL · DADOS</text></g>
+</g>
+</svg>
